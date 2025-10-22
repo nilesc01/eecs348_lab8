@@ -10,4 +10,4 @@ score: score.c
 	$(CC) score.c -o score.exe
 
 clean:
-	rm -f *.o $(TARGETS)
+	rm -f *.o *.exe
